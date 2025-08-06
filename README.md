@@ -26,4 +26,5 @@ This project provides a command-line and Jupyter notebook tool for converting be
 ### 🖥 Option 2: Run in Terminal
 
 ```bash
-python chem_converter.py
+python units_converter_utils.py
+
